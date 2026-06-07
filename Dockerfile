@@ -8,7 +8,10 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir --timeout 120 -i "${PIP_INDEX_URL}" -r requirements.txt
 
 COPY src/ ./src/
+COPY data/ ./data/
 COPY models/ ./models/
+
+RUN python -m src.model_trainer
 
 EXPOSE 8501
 
