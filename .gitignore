@@ -27,6 +27,10 @@ env/
 .DS_Store
 Thumbs.db
 
+# Test artifacts
+.coverage
+.pytest_cache/
+
 # Environment
 .env
 .env.local
