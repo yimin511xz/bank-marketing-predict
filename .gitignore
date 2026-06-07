@@ -1,8 +1,7 @@
-# Data files (not in git)
-data/
-
-# Model artifacts
-models/
+# Model artifacts (trained binary, not in git)
+models/*.pkl
+models/*.joblib
+!models/.gitkeep
 
 # Python
 __pycache__/
@@ -26,6 +25,10 @@ env/
 # OS
 .DS_Store
 Thumbs.db
+
+# Test artifacts
+.coverage
+.pytest_cache/
 
 # Environment
 .env
